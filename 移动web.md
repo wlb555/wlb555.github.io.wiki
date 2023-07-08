@@ -40,4 +40,5 @@ width:auto;
     white-space: nowrap;  
     overflow: hidden;
 }
-## 2.8 
+# 3.移动适配
+
