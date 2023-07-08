@@ -25,4 +25,19 @@ column-reverse 从上向下
 nowrap 不换行，默认值  
 wrap 换行  
 调整行的对齐方式align-content，取值基本与justify-content相同
-
+## 2.6 img图标相似大小
+height:跟其它图标高度一样;  
+width:auto;
+## 2.7 省略号
+父级 {  
+    /* 因为弹性盒子的尺寸可以被内容撑开, 不换行的文字可以撑开这个盒子的尺寸 */  
+    flex: 1;  
+    width: 0;  
+    或者(width直接设值)
+}  
+子级 {  
+    text-overflow: ellipsis;  
+    white-space: nowrap;  
+    overflow: hidden;  
+}
+## 2.8 
