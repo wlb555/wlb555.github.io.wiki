@@ -38,6 +38,6 @@ width:auto;
 子级 {  
     text-overflow: ellipsis;  
     white-space: nowrap;  
-    overflow: hidden;  
+    overflow: hidden;
 }
 ## 2.8 
