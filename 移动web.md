@@ -16,3 +16,13 @@ center 居中
 stretch 默认值，拉伸
 ## 2.3 flex属性
 占用父级剩余尺寸的份数
+## 2.4 flex-direction改变主轴(元素排列)方向
+row 行，水平默认值  
+column 列，垂直  
+row-reverse 从右向左  
+column-reverse 从上向下
+## 2.5 flex-wrap弹性盒子多行排列
+nowrap 不换行，默认值  
+wrap 换行  
+调整行的对齐方式align-content，取值基本与justify-content相同
+
